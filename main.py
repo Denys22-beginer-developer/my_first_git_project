@@ -1,1 +1,1 @@
-print("Hello from Conflict Branch")
+print("Версія з головної гілки")
